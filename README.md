@@ -1,79 +1,82 @@
-# Abdelrahman Khalid — Portfolio
+# Abdelrahman Khalid — Front-End Developer
 
-## 👋 About Me
-Hello! I’m **Abdelrahman Khalid**, a front-end developer with skills in **HTML, CSS, JavaScript**, plus **Bootstrap** and **SwiperJS**.  
-I build clean, responsive designs focused on good user experience and visual appeal.  
-Contact: IIaboody101@gmail.com
+I’m Abdelrahman Khalid, a Front-End Developer focused on building modern, responsive, and user-friendly web interfaces.
 
----
+I started with HTML, CSS, and JavaScript and have been expanding my skills with React.js to build more structured and interactive web applications.
 
-## 💻 Technologies & Tools
-- HTML5  
-- CSS3  
-- JavaScript  
-- Bootstrap  
-- SwiperJS  
+## Technologies & Tools
 
----
+* HTML5
+* CSS3
+* JavaScript (ES6+)
+* React.js
+* Bootstrap
+* React Router
+* SwiperJS
+* Git & GitHub
 
-## 📂 Projects
+## Projects
 
-| Name | Description |
-|-------|-------------|
-| **Zero Design - Layouts 2, 3 & 4** | Part of the “Zero Design” series. Designed multiple layouts with focus on responsive design, clean UI, typography, and CSS layout techniques. |
-| **Mods Restaurant (soon)** | A restaurant style web design project in progress (“soon”). |
-| **Bealthy (soon)** | A fitness site to help people follow workout routines and build a strong, healthy physique in progress (“soon”). |
+### Mini-Store
 
----
+A responsive e-commerce frontend built with React.js.
 
-## 🔎 What I Focus On
+Features include:
 
-- Clean, minimal design styles  
-- Responsive layouts – work well on mobile, tablet, desktop  
-- Good typography and color consistency  
-- Smooth interactions & sliders (using SwiperJS)  
-- Practical use of Bootstrap for layout + responsive utilities  
+* Product listing
+* Product details
+* Shopping cart functionality
+* Cart total calculation
+* Client-side routing
+* Responsive design
+* GitHub Pages deployment
 
----
+Live Demo:
+https://ii3boody.github.io/Mini-Store/
 
-## 🚀 How to Try / See My Work
+Repository:
+https://github.com/II3boody/Mini-Store
 
-1. Clone or download my portfolio repository.  
-2. Open `index.html` in a web browser for the live demo.  
-3. Make sure your internet connection is active if external resources (fonts, Bootstrap, Swiper) are loaded via CDNs.  
-4. Resize the browser or test on different devices to see responsiveness.
+### QuickGen
 
----
+A web application developed as part of a hackathon project, where I worked as a Front-End Team Leader.
 
-## 📸 Screenshots
+The project focuses on building a modern user interface and connecting the frontend with backend functionality.
 
-Here’s an example interface from one of my designs:
+Repository:
+https://github.com/II3boody/QuickGen
 
-<img src="imgs/screenshot-example.png" alt="Portfolio design screenshot" width="300" />
+### Portfolio
 
----
+My current personal portfolio showcasing my Front-End projects and web development work.
 
-## 🧠 Challenges & Learning
+Live Demo:
+https://ii3boody.github.io/portfolio/
 
-- Ensuring consistent look across screen sizes  
-- Managing dependencies (Bootstrap, SwiperJS) without bloating the design  
-- Fine-tuning visual styles: spacing, typography, contrast  
-- Keeping the site performant and smooth  
+## What I Focus On
 
----
+* Responsive web design
+* Clean and structured interfaces
+* React component development
+* Reusable UI components
+* Client-side routing
+* User experience
+* Writing maintainable frontend code
 
-## ⭐ What I’m Working On
+## Currently Learning
 
-- Completing the “Mods Restaurant” design and launching it fully  
-- Adding more interactive features (hover effects, transitions)  
-- Possibly integrating backend or dynamic content later  
-- Continuous improvements to mobile/UX
+I’m currently continuing my React.js learning journey, focusing on building real-world applications and improving my understanding of modern frontend development.
 
----
+My next goal is to expand my skills toward full-stack web development.
 
-## 📜 License
+## Contact
 
-This portfolio and its code are licensed under the **MIT License**.
+GitHub:
+https://github.com/II3boody
 
----
+Email:
+[IIaboody101@gmail.com](mailto:IIaboody101@gmail.com)
 
+## License
+
+This portfolio is licensed under the MIT License.
