@@ -25,6 +25,7 @@
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/enhancements.css">
 </head>
 
 <body>
@@ -196,86 +197,57 @@
             <img src="imgs/skills.webp" alt="Frontend Development Skills" loading="lazy">
 
             <div class="skills">
-
-                <div class="skill my-4 txt-c">
-                    <h3 class="text-uppercase">
-                        HTML5
-                        <span>95%</span>
-                    </h3>
-
-                    <div class="progress">
-                        <span style="width:95%;" class="progress-bar"></span>
-                    </div>
-                </div>
-
-                <div class="skill my-4 txt-c">
-                    <h3 class="text-uppercase">
-                        CSS3
-                        <span>90%</span>
-                    </h3>
-
-                    <div class="progress">
-                        <span style="width:90%;" class="progress-bar"></span>
-                    </div>
-                </div>
-
-                <div class="skill my-4 txt-c">
-                    <h3 class="text-uppercase">
-                        JavaScript (ES6+)
-                        <span>85%</span>
-                    </h3>
-
-                    <div class="progress">
-                        <span style="width:85%;" class="progress-bar"></span>
-                    </div>
-                </div>
-
-                <div class="skill my-4 txt-c">
-                    <h3 class="text-uppercase">
-                        Bootstrap
-                        <span>90%</span>
-                    </h3>
-
-                    <div class="progress">
-                        <span style="width:90%;" class="progress-bar"></span>
-                    </div>
-                </div>
-
-                <div class="skill my-4 txt-c">
-                    <h3 class="text-uppercase">
-                        Git & GitHub
-                        <span>80%</span>
-                    </h3>
-
-                    <div class="progress">
-                        <span style="width:80%;" class="progress-bar"></span>
-                    </div>
-                </div>
-
-                <div class="skill my-4 txt-c">
-                    <h3 class="text-uppercase">
-                        React.js
-                        <span>60%</span>
-                    </h3>
-
-                    <div class="progress">
-                        <span style="width:60%;" class="progress-bar"></span>
-                    </div>
-                </div>
-
-                <div class="skill my-4 txt-c">
-                    <h3 class="text-uppercase">
-                        Problem Solving
-                        <span>75%</span>
-                    </h3>
-
-                    <div class="progress">
-                        <span style="width:75%;" class="progress-bar"></span>
-                    </div>
-                </div>
-
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <h3><i class="fa-solid fa-code" aria-hidden="true"></i>Core &amp; Frameworks</h3>
+                    <ul class="chips list-unstyled m-0 p-0">
+                        <li class="chip">HTML5</li>
+                        <li class="chip">CSS3</li>
+                        <li class="chip">JavaScript (ES6+)</li>
+                        <li class="chip">TypeScript</li>
+                        <li class="chip">React.js</li>
+                        <li class="chip">Next.js</li>
+                    </ul>
+                </article>
+                <article class="skill-card">
+                    <h3><i class="fa-solid fa-palette" aria-hidden="true"></i>Styling</h3>
+                    <ul class="chips list-unstyled m-0 p-0">
+                        <li class="chip">Sass / SCSS</li>
+                        <li class="chip">CSS Modules</li>
+                        <li class="chip">Tailwind CSS</li>
+                        <li class="chip">Bootstrap</li>
+                    </ul>
+                </article>
+                <article class="skill-card">
+                    <h3><i class="fa-solid fa-plug" aria-hidden="true"></i>Integration &amp; Tools</h3>
+                    <ul class="chips list-unstyled m-0 p-0">
+                        <li class="chip">REST API Integration</li>
+                        <li class="chip">Axios</li>
+                        <li class="chip">Git &amp; GitHub</li>
+                        <li class="chip">VS Code</li>
+                        <li class="chip">Postman</li>
+                    </ul>
+                </article>
+                <article class="skill-card">
+                    <h3><i class="fa-solid fa-layer-group" aria-hidden="true"></i>Concepts</h3>
+                    <ul class="chips list-unstyled m-0 p-0">
+                        <li class="chip">Responsive Design</li>
+                        <li class="chip">Internationalization (i18n)</li>
+                        <li class="chip">State Management</li>
+                        <li class="chip">Problem Solving</li>
+                    </ul>
+                </article>
+                <article class="skill-card wide learning">
+                    <h3><i class="fa-solid fa-seedling" aria-hidden="true"></i>Learning now</h3>
+                    <ul class="chips list-unstyled m-0 p-0">
+                        <li class="chip">Node.js</li>
+                        <li class="chip">Angular</li>
+                        <li class="chip">Vue.js</li>
+                    </ul>
+                </article>
             </div>
         </div>
+    </div>
     </section>
 
     <!-- Services -->
@@ -377,6 +349,7 @@
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/2.0.2/anime.min.js" defer></script>
     <script src="js/main.js" defer></script>
+    <script src="js/enhancements.js" defer></script>
     <script src="js/bootstrap.bundle.min.js" defer></script>
 
 </body>
