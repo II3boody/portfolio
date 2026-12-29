@@ -159,10 +159,11 @@ function initSwiper() {
             prevEl: ".swiper-button-prev"
         },
         autoplay: allProjects.length > 1 ? {
-            delay: 4000,
-            disableOnInteraction: true,
-            pauseOnMouseEnter: true
+            delay: 3000,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: false
         } : false,
+        speed: 700,
         loop: enableLoop,
         keyboard: { enabled: true },
         observer: true,
@@ -174,6 +175,10 @@ function initSwiper() {
             1024: { slidesPerView: 1, spaceBetween: 30 }
         }
     });
+
+    if (allProjects.length > 1 && swiperInstance.autoplay) {
+        swiperInstance.autoplay.start();
+    }
 }
 // ====================== Popup Function ======================
 function showPopup(index) {
