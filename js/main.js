@@ -27,10 +27,9 @@ const toast = document.getElementById("Toast");
 async function fetchGitHubProjects() {
     const CACHE_KEY = "github_projects";
     const CACHE_TIME_KEY = "github_projects_timestamp";
-    const CACHE_DURATION = 1000 * 60 * 60 * 2; // ساعتين
+    const CACHE_DURATION = 1000 * 60 * 60 * 2;
 
     try {
-        // استخدام الكاش أولاً
         const cache = localStorage.getItem(CACHE_KEY);
         const cacheTime = localStorage.getItem(CACHE_TIME_KEY);
         const now = Date.now();

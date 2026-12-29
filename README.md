@@ -51,7 +51,7 @@ https://github.com/II3boody/QuickGen
 My current personal portfolio showcasing my Front-End projects and web development work.
 
 Live Demo:
-https://ii3boody.github.io/portfolio/
+https://github.com/II3boody/Portfolio-NEXT
 
 ## What I Focus On
 

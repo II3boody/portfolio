@@ -1,15 +1,12 @@
-/* 1) "Old portfolio" notice: shows 10s after load and blocks the page
-   2) Skills: chips animate in when the section scrolls into view */
 
-// ⚠️ حط هنا لينك البورتفوليو الجديد بعد ما تنشره
-const NEW_PORTFOLIO_URL = "https://REPLACE-WITH-NEW-PORTFOLIO-URL";
+const NEW_PORTFOLIO_URL = "https://portfolio-next-lyart-theta.vercel.app/";
 const NOTICE_DELAY_MS = 10000;
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* ---------- Old portfolio notice ---------- */
 function initLegacyNotice() {
-  try { if (sessionStorage.getItem("legacyNoticeSeen")) return; } catch (e) {}
+  try { if (sessionStorage.getItem("legacyNoticeSeen")) return; } catch (e) { }
 
   const overlay = document.createElement("div");
   overlay.className = "legacy-notice";
@@ -32,7 +29,7 @@ function initLegacyNotice() {
   const previousFocus = document.activeElement;
 
   function close() {
-    try { sessionStorage.setItem("legacyNoticeSeen", "1"); } catch (e) {}
+    try { sessionStorage.setItem("legacyNoticeSeen", "1"); } catch (e) { }
     document.body.style.overflow = "";
     document.removeEventListener("keydown", onKey);
     overlay.remove();
@@ -41,7 +38,6 @@ function initLegacyNotice() {
   function onKey(e) {
     if (e.key === "Escape") return close();
     if (e.key !== "Tab") return;
-    // احبس الـ focus جوه النافذة
     const first = primary, last = stay;
     if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
     else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
